@@ -1,0 +1,58 @@
+[
+  {
+    "path": "now-text.zip",
+    "url": "https://www.corpusdata.org/now/samples/now-text.zip",
+    "sha256": "179e20838feff803491ce1e2e9b19fac3378736d936f67b4724a605206a67c98",
+    "bytes": 475021724,
+    "redistributed": false
+  },
+  {
+    "path": "now-sources.zip",
+    "url": "https://www.corpusdata.org/now/samples/now-sources.zip",
+    "sha256": "d1d414fa864a597c57572717e497d9244383e333da1d2f73978e43d819de52fc",
+    "bytes": 27357626,
+    "redistributed": false
+  },
+  {
+    "path": "glowbe-text.zip",
+    "url": "https://www.corpusdata.org/glowbe/samples/text.zip",
+    "sha256": "11ca74f60a94cb212ac861ee51d184d79bbbc318f2902420f1d63d8e4a8223a3",
+    "bytes": 4484764,
+    "redistributed": false
+  },
+  {
+    "path": "ice-ng.zip",
+    "url": "https://datastore.uni-muenster.de/records/96rnk-n3395/files/ICE%20Nigeria.zip?download=1",
+    "sha256": "343535f8235bcc31b39ff7be2bc7965831399643ef494e255ca485c2ae22f05b",
+    "bytes": 14885550,
+    "redistributed": false
+  },
+  {
+    "path": "hc3.jsonl",
+    "url": "https://huggingface.co/datasets/Hello-SimpleAI/HC3/resolve/4d0ff18143b5a7e1b1e79beb540c04549d1e59d3/all.jsonl",
+    "sha256": "ee231f82283d754050a4dc58ecf9331afaf5daea7283c6da0b096ed0fb2774cf",
+    "bytes": 73722850,
+    "redistributed": false
+  },
+  {
+    "path": "wild.parquet",
+    "url": "https://huggingface.co/datasets/allenai/WildChat-1M/resolve/7d6490e462285cf85d91eabea0f9a954fbddcd1f/data/train-00000-of-00014.parquet",
+    "sha256": "abec2a13129db8c0e6a2d3a51ff12644873c748205a6fdf6551fbcb34430e51c",
+    "bytes": 230786095,
+    "redistributed": false
+  },
+  {
+    "path": "release/data/pubmed_2020_sample.txt",
+    "url": "https://raw.githubusercontent.com/tjuzek/delve/0b7e2ba538bcc51ea538594512ef591ec24a1af1/data/pubmed_2020_sample.txt",
+    "sha256": "8dd9ecb02099a4a2bcdff41bdf6868b119ba65133adfb1d3d0634aec3b1415d5",
+    "bytes": 7640757,
+    "redistributed": false
+  },
+  {
+    "path": "release/data/pubmed_2024_sample.txt",
+    "url": "https://raw.githubusercontent.com/tjuzek/delve/0b7e2ba538bcc51ea538594512ef591ec24a1af1/data/pubmed_2024_sample.txt",
+    "sha256": "3df6b93278f3225a9e3b8405762006f5490024aa03998b6ecdd469d18b2847ec",
+    "bytes": 8722885,
+    "redistributed": false
+  }
+]

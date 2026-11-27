@@ -1,0 +1,349 @@
+source,group,stratum,documents_or_conversations,assistant_turns,word_count,target,hits,per_million,poisson_95_low,poisson_95_high
+NOW,GB,all,26298,,16093569,delve,46,2.858,2.093,3.813
+NOW,GB,all,26298,,16093569,delve into,24,1.491,0.955,2.219
+NOW,GB,all,26298,,16093569,inflected delve family,106,6.586,5.392,7.966
+NOW,GB,all,26298,,16093569,inflected delve family + into,73,4.536,3.555,5.703
+NOW,NG,all,13975,,6734652,delve,7,1.039,0.418,2.142
+NOW,NG,all,13975,,6734652,delve into,5,0.742,0.241,1.733
+NOW,NG,all,13975,,6734652,inflected delve family,27,4.009,2.642,5.833
+NOW,NG,all,13975,,6734652,inflected delve family + into,20,2.97,1.814,4.586
+NOW,US,all,64882,,41174363,delve,103,2.502,2.042,3.034
+NOW,US,all,64882,,41174363,delve into,82,1.992,1.584,2.472
+NOW,US,all,64882,,41174363,inflected delve family,239,5.805,5.092,6.589
+NOW,US,all,64882,,41174363,inflected delve family + into,187,4.542,3.914,5.241
+NOW,GB,2010,991,,678541,delve,0,0.0,0,5.436
+NOW,GB,2010,991,,678541,delve into,0,0.0,0,5.436
+NOW,GB,2010,991,,678541,inflected delve family,1,1.474,0.037,8.211
+NOW,GB,2010,991,,678541,inflected delve family + into,1,1.474,0.037,8.211
+NOW,GB,2011,950,,666189,delve,2,3.002,0.364,10.845
+NOW,GB,2011,950,,666189,delve into,1,1.501,0.038,8.363
+NOW,GB,2011,950,,666189,inflected delve family,4,6.004,1.636,15.373
+NOW,GB,2011,950,,666189,inflected delve family + into,3,4.503,0.929,13.16
+NOW,GB,2012,1081,,680167,delve,4,5.881,1.602,15.057
+NOW,GB,2012,1081,,680167,delve into,3,4.411,0.91,12.89
+NOW,GB,2012,1081,,680167,inflected delve family,7,10.292,4.138,21.205
+NOW,GB,2012,1081,,680167,inflected delve family + into,6,8.821,3.237,19.2
+NOW,GB,2013,1140,,706396,delve,5,7.078,2.298,16.518
+NOW,GB,2013,1140,,706396,delve into,2,2.831,0.343,10.228
+NOW,GB,2013,1140,,706396,inflected delve family,7,9.909,3.984,20.417
+NOW,GB,2013,1140,,706396,inflected delve family + into,4,5.663,1.543,14.498
+NOW,GB,2014,998,,655164,delve,1,1.526,0.039,8.504
+NOW,GB,2014,998,,655164,delve into,1,1.526,0.039,8.504
+NOW,GB,2014,998,,655164,inflected delve family,4,6.105,1.664,15.632
+NOW,GB,2014,998,,655164,inflected delve family + into,4,6.105,1.664,15.632
+NOW,GB,2015,1235,,800823,delve,1,1.249,0.032,6.957
+NOW,GB,2015,1235,,800823,delve into,1,1.249,0.032,6.957
+NOW,GB,2015,1235,,800823,inflected delve family,3,3.746,0.773,10.948
+NOW,GB,2015,1235,,800823,inflected delve family + into,3,3.746,0.773,10.948
+NOW,GB,2016,2841,,1633373,delve,3,1.837,0.379,5.368
+NOW,GB,2016,2841,,1633373,delve into,2,1.224,0.148,4.423
+NOW,GB,2016,2841,,1633373,inflected delve family,11,6.735,3.362,12.05
+NOW,GB,2016,2841,,1633373,inflected delve family + into,9,5.51,2.52,10.46
+NOW,GB,2017,3248,,1748628,delve,2,1.144,0.139,4.132
+NOW,GB,2017,3248,,1748628,delve into,2,1.144,0.139,4.132
+NOW,GB,2017,3248,,1748628,inflected delve family,7,4.003,1.609,8.248
+NOW,GB,2017,3248,,1748628,inflected delve family + into,6,3.431,1.259,7.468
+NOW,GB,2018,2865,,1562557,delve,5,3.2,1.039,7.467
+NOW,GB,2018,2865,,1562557,delve into,4,2.56,0.697,6.554
+NOW,GB,2018,2865,,1562557,inflected delve family,10,6.4,3.069,11.769
+NOW,GB,2018,2865,,1562557,inflected delve family + into,9,5.76,2.634,10.934
+NOW,GB,2019,3082,,1951804,delve,8,4.099,1.77,8.076
+NOW,GB,2019,3082,,1951804,delve into,4,2.049,0.558,5.247
+NOW,GB,2019,3082,,1951804,inflected delve family,14,7.173,3.921,12.035
+NOW,GB,2019,3082,,1951804,inflected delve family + into,7,3.586,1.442,7.389
+NOW,GB,2020,4258,,2977220,delve,6,2.015,0.74,4.386
+NOW,GB,2020,4258,,2977220,delve into,1,0.336,0.009,1.871
+NOW,GB,2020,4258,,2977220,inflected delve family,20,6.718,4.103,10.375
+NOW,GB,2020,4258,,2977220,inflected delve family + into,11,3.695,1.844,6.611
+NOW,GB,2021,3609,,2032707,delve,9,4.428,2.025,8.405
+NOW,GB,2021,3609,,2032707,delve into,3,1.476,0.304,4.313
+NOW,GB,2021,3609,,2032707,inflected delve family,18,8.855,5.248,13.995
+NOW,GB,2021,3609,,2032707,inflected delve family + into,10,4.92,2.359,9.047
+NOW,NG,2010,22,,17320,delve,0,0.0,0,212.984
+NOW,NG,2010,22,,17320,delve into,0,0.0,0,212.984
+NOW,NG,2010,22,,17320,inflected delve family,0,0.0,0,212.984
+NOW,NG,2010,22,,17320,inflected delve family + into,0,0.0,0,212.984
+NOW,NG,2011,85,,68630,delve,0,0.0,0,53.75
+NOW,NG,2011,85,,68630,delve into,0,0.0,0,53.75
+NOW,NG,2011,85,,68630,inflected delve family,0,0.0,0,53.75
+NOW,NG,2011,85,,68630,inflected delve family + into,0,0.0,0,53.75
+NOW,NG,2012,103,,78389,delve,0,0.0,0,47.059
+NOW,NG,2012,103,,78389,delve into,0,0.0,0,47.059
+NOW,NG,2012,103,,78389,inflected delve family,2,25.514,3.09,92.165
+NOW,NG,2012,103,,78389,inflected delve family + into,2,25.514,3.09,92.165
+NOW,NG,2013,126,,94726,delve,0,0.0,0,38.943
+NOW,NG,2013,126,,94726,delve into,0,0.0,0,38.943
+NOW,NG,2013,126,,94726,inflected delve family,0,0.0,0,38.943
+NOW,NG,2013,126,,94726,inflected delve family + into,0,0.0,0,38.943
+NOW,NG,2014,150,,114974,delve,0,0.0,0,32.084
+NOW,NG,2014,150,,114974,delve into,0,0.0,0,32.084
+NOW,NG,2014,150,,114974,inflected delve family,0,0.0,0,32.084
+NOW,NG,2014,150,,114974,inflected delve family + into,0,0.0,0,32.084
+NOW,NG,2015,122,,81712,delve,0,0.0,0,45.145
+NOW,NG,2015,122,,81712,delve into,0,0.0,0,45.145
+NOW,NG,2015,122,,81712,inflected delve family,0,0.0,0,45.145
+NOW,NG,2015,122,,81712,inflected delve family + into,0,0.0,0,45.145
+NOW,NG,2016,2109,,945495,delve,2,2.115,0.256,7.641
+NOW,NG,2016,2109,,945495,delve into,2,2.115,0.256,7.641
+NOW,NG,2016,2109,,945495,inflected delve family,6,6.346,2.329,13.812
+NOW,NG,2016,2109,,945495,inflected delve family + into,4,4.231,1.153,10.832
+NOW,NG,2017,2692,,1200821,delve,0,0.0,0,3.072
+NOW,NG,2017,2692,,1200821,delve into,0,0.0,0,3.072
+NOW,NG,2017,2692,,1200821,inflected delve family,0,0.0,0,3.072
+NOW,NG,2017,2692,,1200821,inflected delve family + into,0,0.0,0,3.072
+NOW,NG,2018,2752,,1335763,delve,0,0.0,0,2.762
+NOW,NG,2018,2752,,1335763,delve into,0,0.0,0,2.762
+NOW,NG,2018,2752,,1335763,inflected delve family,2,1.497,0.181,5.409
+NOW,NG,2018,2752,,1335763,inflected delve family + into,2,1.497,0.181,5.409
+NOW,NG,2019,2818,,1313714,delve,3,2.284,0.471,6.674
+NOW,NG,2019,2818,,1313714,delve into,3,2.284,0.471,6.674
+NOW,NG,2019,2818,,1313714,inflected delve family,7,5.328,2.142,10.979
+NOW,NG,2019,2818,,1313714,inflected delve family + into,5,3.806,1.236,8.882
+NOW,NG,2020,1527,,812172,delve,1,1.231,0.031,6.86
+NOW,NG,2020,1527,,812172,delve into,0,0.0,0,4.542
+NOW,NG,2020,1527,,812172,inflected delve family,7,8.619,3.465,17.758
+NOW,NG,2020,1527,,812172,inflected delve family + into,5,6.156,1.999,14.367
+NOW,NG,2021,1469,,670936,delve,1,1.49,0.038,8.304
+NOW,NG,2021,1469,,670936,delve into,0,0.0,0,5.498
+NOW,NG,2021,1469,,670936,inflected delve family,3,4.471,0.922,13.067
+NOW,NG,2021,1469,,670936,inflected delve family + into,2,2.981,0.361,10.768
+NOW,US,2010,1138,,938254,delve,2,2.132,0.258,7.7
+NOW,US,2010,1138,,938254,delve into,2,2.132,0.258,7.7
+NOW,US,2010,1138,,938254,inflected delve family,3,3.197,0.659,9.344
+NOW,US,2010,1138,,938254,inflected delve family + into,3,3.197,0.659,9.344
+NOW,US,2011,1240,,1025411,delve,1,0.975,0.025,5.434
+NOW,US,2011,1240,,1025411,delve into,0,0.0,0,3.597
+NOW,US,2011,1240,,1025411,inflected delve family,4,3.901,1.063,9.988
+NOW,US,2011,1240,,1025411,inflected delve family + into,3,2.926,0.603,8.55
+NOW,US,2012,981,,854628,delve,4,4.68,1.275,11.984
+NOW,US,2012,981,,854628,delve into,4,4.68,1.275,11.984
+NOW,US,2012,981,,854628,inflected delve family,9,10.531,4.815,19.991
+NOW,US,2012,981,,854628,inflected delve family + into,7,8.191,3.293,16.876
+NOW,US,2013,1002,,952736,delve,6,6.298,2.311,13.707
+NOW,US,2013,1002,,952736,delve into,4,4.198,1.144,10.75
+NOW,US,2013,1002,,952736,inflected delve family,11,11.546,5.764,20.658
+NOW,US,2013,1002,,952736,inflected delve family + into,8,8.397,3.625,16.545
+NOW,US,2014,1021,,919557,delve,3,3.262,0.673,9.534
+NOW,US,2014,1021,,919557,delve into,2,2.175,0.263,7.857
+NOW,US,2014,1021,,919557,inflected delve family,7,7.612,3.061,15.684
+NOW,US,2014,1021,,919557,inflected delve family + into,5,5.437,1.766,12.689
+NOW,US,2015,1158,,928363,delve,4,4.309,1.174,11.032
+NOW,US,2015,1158,,928363,delve into,2,2.154,0.261,7.782
+NOW,US,2015,1158,,928363,inflected delve family,6,6.463,2.372,14.067
+NOW,US,2015,1158,,928363,inflected delve family + into,4,4.309,1.174,11.032
+NOW,US,2016,3110,,1721201,delve,2,1.162,0.141,4.197
+NOW,US,2016,3110,,1721201,delve into,2,1.162,0.141,4.197
+NOW,US,2016,3110,,1721201,inflected delve family,9,5.229,2.391,9.926
+NOW,US,2016,3110,,1721201,inflected delve family + into,7,4.067,1.635,8.379
+NOW,US,2017,3522,,2078311,delve,4,1.925,0.524,4.928
+NOW,US,2017,3522,,2078311,delve into,2,0.962,0.117,3.476
+NOW,US,2017,3522,,2078311,inflected delve family,8,3.849,1.662,7.585
+NOW,US,2017,3522,,2078311,inflected delve family + into,6,2.887,1.059,6.284
+NOW,US,2018,3272,,2112517,delve,5,2.367,0.769,5.523
+NOW,US,2018,3272,,2112517,delve into,5,2.367,0.769,5.523
+NOW,US,2018,3272,,2112517,inflected delve family,14,6.627,3.623,11.119
+NOW,US,2018,3272,,2112517,inflected delve family + into,13,6.154,3.277,10.523
+NOW,US,2019,8409,,4520078,delve,8,1.77,0.764,3.487
+NOW,US,2019,8409,,4520078,delve into,6,1.327,0.487,2.889
+NOW,US,2019,8409,,4520078,inflected delve family,17,3.761,2.191,6.022
+NOW,US,2019,8409,,4520078,inflected delve family + into,15,3.319,1.857,5.473
+NOW,US,2020,19694,,11682628,delve,23,1.969,1.248,2.954
+NOW,US,2020,19694,,11682628,delve into,18,1.541,0.913,2.435
+NOW,US,2020,19694,,11682628,inflected delve family,64,5.478,4.219,6.996
+NOW,US,2020,19694,,11682628,inflected delve family + into,48,4.109,3.029,5.447
+NOW,US,2021,20335,,13440679,delve,41,3.05,2.189,4.138
+NOW,US,2021,20335,,13440679,delve into,35,2.604,1.814,3.622
+NOW,US,2021,20335,,13440679,inflected delve family,87,6.473,5.185,7.984
+NOW,US,2021,20335,,13440679,inflected delve family + into,68,5.059,3.929,6.414
+WildChat,gpt-3.5-turbo-0301,all,16163,49306,8427226,delve,83,9.849,7.845,12.209
+WildChat,gpt-3.5-turbo-0301,all,16163,49306,8427226,delve into,41,4.865,3.491,6.6
+WildChat,gpt-3.5-turbo-0301,all,16163,49306,8427226,inflected delve family,171,20.291,17.364,23.571
+WildChat,gpt-3.5-turbo-0301,all,16163,49306,8427226,inflected delve family + into,88,10.442,8.375,12.865
+WildChat,gpt-4-0314,all,12362,24404,7991607,delve,430,53.806,48.84,59.141
+WildChat,gpt-4-0314,all,12362,24404,7991607,delve into,285,35.662,31.642,40.052
+WildChat,gpt-4-0314,all,12362,24404,7991607,inflected delve family,925,115.746,108.407,123.452
+WildChat,gpt-4-0314,all,12362,24404,7991607,inflected delve family + into,666,83.337,77.128,89.914
+WildChat,gpt-3.5-turbo-0301,user-target-excluded,16126,49142,8395437,delve,73,8.695,6.816,10.933
+WildChat,gpt-3.5-turbo-0301,user-target-excluded,16126,49142,8395437,delve into,37,4.407,3.103,6.075
+WildChat,gpt-3.5-turbo-0301,user-target-excluded,16126,49142,8395437,inflected delve family,152,18.105,15.341,21.223
+WildChat,gpt-3.5-turbo-0301,user-target-excluded,16126,49142,8395437,inflected delve family + into,78,9.291,7.344,11.595
+WildChat,gpt-4-0314,user-target-excluded,12216,23980,7844210,delve,394,50.228,45.39,55.441
+WildChat,gpt-4-0314,user-target-excluded,12216,23980,7844210,delve into,267,34.038,30.077,38.375
+WildChat,gpt-4-0314,user-target-excluded,12216,23980,7844210,inflected delve family,818,104.281,97.256,111.679
+WildChat,gpt-4-0314,user-target-excluded,12216,23980,7844210,inflected delve family + into,591,75.342,69.39,81.669
+GloWbE,GloWbE ng b,all,10,,9875,delve,0,0.0,0.0,373.557
+GloWbE,GloWbE ng b,all,10,,9875,delve into,0,0.0,0.0,373.557
+GloWbE,GloWbE ng b,all,10,,9875,inflected delve family,0,0.0,0.0,373.557
+GloWbE,GloWbE ng b,all,10,,9875,inflected delve family + into,0,0.0,0.0,373.557
+GloWbE,GloWbE ng all,all,37,,43000,delve,0,0.0,0.0,85.788
+GloWbE,GloWbE ng all,all,37,,43000,delve into,0,0.0,0.0,85.788
+GloWbE,GloWbE ng all,all,37,,43000,inflected delve family,0,0.0,0.0,85.788
+GloWbE,GloWbE ng all,all,37,,43000,inflected delve family + into,0,0.0,0.0,85.788
+GloWbE,GloWbE ng g,all,27,,33125,delve,0,0.0,0.0,111.362
+GloWbE,GloWbE ng g,all,27,,33125,delve into,0,0.0,0.0,111.362
+GloWbE,GloWbE ng g,all,27,,33125,inflected delve family,0,0.0,0.0,111.362
+GloWbE,GloWbE ng g,all,27,,33125,inflected delve family + into,0,0.0,0.0,111.362
+GloWbE,GloWbE gb b,all,115,,94973,delve,0,0.0,0.0,38.841
+GloWbE,GloWbE gb b,all,115,,94973,delve into,0,0.0,0.0,38.841
+GloWbE,GloWbE gb b,all,115,,94973,inflected delve family,0,0.0,0.0,38.841
+GloWbE,GloWbE gb b,all,115,,94973,inflected delve family + into,0,0.0,0.0,38.841
+GloWbE,GloWbE gb all,all,339,,300326,delve,0,0.0,0.0,12.283
+GloWbE,GloWbE gb all,all,339,,300326,delve into,0,0.0,0.0,12.283
+GloWbE,GloWbE gb all,all,339,,300326,inflected delve family,0,0.0,0.0,12.283
+GloWbE,GloWbE gb all,all,339,,300326,inflected delve family + into,0,0.0,0.0,12.283
+GloWbE,GloWbE gb g,all,224,,205353,delve,0,0.0,0.0,17.964
+GloWbE,GloWbE gb g,all,224,,205353,delve into,0,0.0,0.0,17.964
+GloWbE,GloWbE gb g,all,224,,205353,inflected delve family,0,0.0,0.0,17.964
+GloWbE,GloWbE gb g,all,224,,205353,inflected delve family + into,0,0.0,0.0,17.964
+GloWbE,GloWbE us b,all,116,,83772,delve,0,0.0,0.0,44.035
+GloWbE,GloWbE us b,all,116,,83772,delve into,0,0.0,0.0,44.035
+GloWbE,GloWbE us b,all,116,,83772,inflected delve family,0,0.0,0.0,44.035
+GloWbE,GloWbE us b,all,116,,83772,inflected delve family + into,0,0.0,0.0,44.035
+GloWbE,GloWbE us all,all,338,,406581,delve,0,0.0,0.0,9.073
+GloWbE,GloWbE us all,all,338,,406581,delve into,0,0.0,0.0,9.073
+GloWbE,GloWbE us all,all,338,,406581,inflected delve family,0,0.0,0.0,9.073
+GloWbE,GloWbE us all,all,338,,406581,inflected delve family + into,0,0.0,0.0,9.073
+GloWbE,GloWbE us g,all,222,,322809,delve,0,0.0,0.0,11.427
+GloWbE,GloWbE us g,all,222,,322809,delve into,0,0.0,0.0,11.427
+GloWbE,GloWbE us g,all,222,,322809,inflected delve family,0,0.0,0.0,11.427
+GloWbE,GloWbE us g,all,222,,322809,inflected delve family + into,0,0.0,0.0,11.427
+ICE,ICE Nigeria written,all,510,,397715,delve,2,5.029,0.609,18.165
+ICE,ICE Nigeria written,all,510,,397715,delve into,2,5.029,0.609,18.165
+ICE,ICE Nigeria written,all,510,,397715,inflected delve family,6,15.086,5.536,32.836
+ICE,ICE Nigeria written,all,510,,397715,inflected delve family + into,6,15.086,5.536,32.836
+ICE,ICE Nigeria academic_humanities,all,11,,20051,delve,0,0.0,0.0,183.975
+ICE,ICE Nigeria academic_humanities,all,11,,20051,delve into,0,0.0,0.0,183.975
+ICE,ICE Nigeria academic_humanities,all,11,,20051,inflected delve family,0,0.0,0.0,183.975
+ICE,ICE Nigeria academic_humanities,all,11,,20051,inflected delve family + into,0,0.0,0.0,183.975
+ICE,ICE Nigeria academic_natural_sciences,all,11,,19356,delve,0,0.0,0.0,190.581
+ICE,ICE Nigeria academic_natural_sciences,all,11,,19356,delve into,0,0.0,0.0,190.581
+ICE,ICE Nigeria academic_natural_sciences,all,11,,19356,inflected delve family,0,0.0,0.0,190.581
+ICE,ICE Nigeria academic_natural_sciences,all,11,,19356,inflected delve family + into,0,0.0,0.0,190.581
+ICE,ICE Nigeria academic_social_sciences,all,11,,19557,delve,0,0.0,0.0,188.622
+ICE,ICE Nigeria academic_social_sciences,all,11,,19557,delve into,0,0.0,0.0,188.622
+ICE,ICE Nigeria academic_social_sciences,all,11,,19557,inflected delve family,0,0.0,0.0,188.622
+ICE,ICE Nigeria academic_social_sciences,all,11,,19557,inflected delve family + into,0,0.0,0.0,188.622
+ICE,ICE Nigeria academic_technical,all,11,,19542,delve,0,0.0,0.0,188.767
+ICE,ICE Nigeria academic_technical,all,11,,19542,delve into,0,0.0,0.0,188.767
+ICE,ICE Nigeria academic_technical,all,11,,19542,inflected delve family,0,0.0,0.0,188.767
+ICE,ICE Nigeria academic_technical,all,11,,19542,inflected delve family + into,0,0.0,0.0,188.767
+ICE,ICE Nigeria administrative,all,30,,19531,delve,0,0.0,0.0,188.873
+ICE,ICE Nigeria administrative,all,30,,19531,delve into,0,0.0,0.0,188.873
+ICE,ICE Nigeria administrative,all,30,,19531,inflected delve family,0,0.0,0.0,188.873
+ICE,ICE Nigeria administrative,all,30,,19531,inflected delve family + into,0,0.0,0.0,188.873
+ICE,ICE Nigeria business_letters,all,93,,29933,delve,1,33.408,0.846,186.137
+ICE,ICE Nigeria business_letters,all,93,,29933,delve into,1,33.408,0.846,186.137
+ICE,ICE Nigeria business_letters,all,93,,29933,inflected delve family,1,33.408,0.846,186.137
+ICE,ICE Nigeria business_letters,all,93,,29933,inflected delve family + into,1,33.408,0.846,186.137
+ICE,ICE Nigeria editorial,all,28,,19985,delve,0,0.0,0.0,184.582
+ICE,ICE Nigeria editorial,all,28,,19985,delve into,0,0.0,0.0,184.582
+ICE,ICE Nigeria editorial,all,28,,19985,inflected delve family,0,0.0,0.0,184.582
+ICE,ICE Nigeria editorial,all,28,,19985,inflected delve family + into,0,0.0,0.0,184.582
+ICE,ICE Nigeria exams,all,54,,19997,delve,0,0.0,0.0,184.472
+ICE,ICE Nigeria exams,all,54,,19997,delve into,0,0.0,0.0,184.472
+ICE,ICE Nigeria exams,all,54,,19997,inflected delve family,0,0.0,0.0,184.472
+ICE,ICE Nigeria exams,all,54,,19997,inflected delve family + into,0,0.0,0.0,184.472
+ICE,ICE Nigeria novels,all,20,,40118,delve,0,0.0,0.0,91.951
+ICE,ICE Nigeria novels,all,20,,40118,delve into,0,0.0,0.0,91.951
+ICE,ICE Nigeria novels,all,20,,40118,inflected delve family,0,0.0,0.0,91.951
+ICE,ICE Nigeria novels,all,20,,40118,inflected delve family + into,0,0.0,0.0,91.951
+ICE,ICE Nigeria popular_humanities,all,20,,20028,delve,1,49.93,1.264,278.193
+ICE,ICE Nigeria popular_humanities,all,20,,20028,delve into,1,49.93,1.264,278.193
+ICE,ICE Nigeria popular_humanities,all,20,,20028,inflected delve family,3,149.79,30.89,437.751
+ICE,ICE Nigeria popular_humanities,all,20,,20028,inflected delve family + into,3,149.79,30.89,437.751
+ICE,ICE Nigeria popular_natural_sciences,all,19,,19894,delve,0,0.0,0.0,185.427
+ICE,ICE Nigeria popular_natural_sciences,all,19,,19894,delve into,0,0.0,0.0,185.427
+ICE,ICE Nigeria popular_natural_sciences,all,19,,19894,inflected delve family,0,0.0,0.0,185.427
+ICE,ICE Nigeria popular_natural_sciences,all,19,,19894,inflected delve family + into,0,0.0,0.0,185.427
+ICE,ICE Nigeria popular_social_sciences,all,15,,20078,delve,0,0.0,0.0,183.727
+ICE,ICE Nigeria popular_social_sciences,all,15,,20078,delve into,0,0.0,0.0,183.727
+ICE,ICE Nigeria popular_social_sciences,all,15,,20078,inflected delve family,0,0.0,0.0,183.727
+ICE,ICE Nigeria popular_social_sciences,all,15,,20078,inflected delve family + into,0,0.0,0.0,183.727
+ICE,ICE Nigeria popular_technology,all,33,,20074,delve,0,0.0,0.0,183.764
+ICE,ICE Nigeria popular_technology,all,33,,20074,delve into,0,0.0,0.0,183.764
+ICE,ICE Nigeria popular_technology,all,33,,20074,inflected delve family,0,0.0,0.0,183.764
+ICE,ICE Nigeria popular_technology,all,33,,20074,inflected delve family + into,0,0.0,0.0,183.764
+ICE,ICE Nigeria reportage,all,69,,40032,delve,0,0.0,0.0,92.148
+ICE,ICE Nigeria reportage,all,69,,40032,delve into,0,0.0,0.0,92.148
+ICE,ICE Nigeria reportage,all,69,,40032,inflected delve family,2,49.96,6.05,180.473
+ICE,ICE Nigeria reportage,all,69,,40032,inflected delve family + into,2,49.96,6.05,180.473
+ICE,ICE Nigeria skills_hobbies,all,25,,19980,delve,0,0.0,0.0,184.629
+ICE,ICE Nigeria skills_hobbies,all,25,,19980,delve into,0,0.0,0.0,184.629
+ICE,ICE Nigeria skills_hobbies,all,25,,19980,inflected delve family,0,0.0,0.0,184.629
+ICE,ICE Nigeria skills_hobbies,all,25,,19980,inflected delve family + into,0,0.0,0.0,184.629
+ICE,ICE Nigeria social_letters,all,48,,29765,delve,0,0.0,0.0,123.933
+ICE,ICE Nigeria social_letters,all,48,,29765,delve into,0,0.0,0.0,123.933
+ICE,ICE Nigeria social_letters,all,48,,29765,inflected delve family,0,0.0,0.0,123.933
+ICE,ICE Nigeria social_letters,all,48,,29765,inflected delve family + into,0,0.0,0.0,123.933
+ICE,ICE Nigeria student_essays,all,12,,19794,delve,0,0.0,0.0,186.364
+ICE,ICE Nigeria student_essays,all,12,,19794,delve into,0,0.0,0.0,186.364
+ICE,ICE Nigeria student_essays,all,12,,19794,inflected delve family,0,0.0,0.0,186.364
+ICE,ICE Nigeria student_essays,all,12,,19794,inflected delve family + into,0,0.0,0.0,186.364
+PubMed,PubMed 2020 release,all,5207,,1095683,delve,1,0.913,0.023,5.085
+PubMed,PubMed 2020 release,all,5207,,1095683,delve into,0,0.0,0.0,3.367
+PubMed,PubMed 2020 release,all,5207,,1095683,inflected delve family,1,0.913,0.023,5.085
+PubMed,PubMed 2020 release,all,5207,,1095683,inflected delve family + into,0,0.0,0.0,3.367
+PubMed,PubMed 2024 release,all,5551,,1236434,delve,9,7.279,3.328,13.818
+PubMed,PubMed 2024 release,all,5551,,1236434,delve into,7,5.661,2.276,11.665
+PubMed,PubMed 2024 release,all,5551,,1236434,inflected delve family,32,25.881,17.703,36.536
+PubMed,PubMed 2024 release,all,5551,,1236434,inflected delve family + into,29,23.455,15.708,33.685
+HC3,HC3 all human,all,23865,,3172742,delve,7,2.206,0.887,4.546
+HC3,HC3 all human,all,23865,,3172742,delve into,3,0.946,0.195,2.763
+HC3,HC3 all human,all,23865,,3172742,inflected delve family,11,3.467,1.731,6.203
+HC3,HC3 all human,all,23865,,3172742,inflected delve family + into,6,1.891,0.694,4.116
+HC3,HC3 reddit_eli5 human,all,16657,,2179985,delve,7,3.211,1.291,6.616
+HC3,HC3 reddit_eli5 human,all,16657,,2179985,delve into,3,1.376,0.284,4.022
+HC3,HC3 reddit_eli5 human,all,16657,,2179985,inflected delve family,10,4.587,2.2,8.436
+HC3,HC3 reddit_eli5 human,all,16657,,2179985,inflected delve family + into,5,2.294,0.745,5.352
+HC3,HC3 all ChatGPT,all,23865,,4280860,delve,1,0.234,0.006,1.302
+HC3,HC3 all ChatGPT,all,23865,,4280860,delve into,0,0.0,0.0,0.862
+HC3,HC3 all ChatGPT,all,23865,,4280860,inflected delve family,1,0.234,0.006,1.302
+HC3,HC3 all ChatGPT,all,23865,,4280860,inflected delve family + into,0,0.0,0.0,0.862
+HC3,HC3 reddit_eli5 ChatGPT,all,16657,,2925159,delve,0,0.0,0.0,1.261
+HC3,HC3 reddit_eli5 ChatGPT,all,16657,,2925159,delve into,0,0.0,0.0,1.261
+HC3,HC3 reddit_eli5 ChatGPT,all,16657,,2925159,inflected delve family,0,0.0,0.0,1.261
+HC3,HC3 reddit_eli5 ChatGPT,all,16657,,2925159,inflected delve family + into,0,0.0,0.0,1.261
+HC3,HC3 open_qa human,all,1187,,34940,delve,0,0.0,0.0,105.578
+HC3,HC3 open_qa human,all,1187,,34940,delve into,0,0.0,0.0,105.578
+HC3,HC3 open_qa human,all,1187,,34940,inflected delve family,0,0.0,0.0,105.578
+HC3,HC3 open_qa human,all,1187,,34940,inflected delve family + into,0,0.0,0.0,105.578
+HC3,HC3 open_qa ChatGPT,all,1187,,140631,delve,0,0.0,0.0,26.231
+HC3,HC3 open_qa ChatGPT,all,1187,,140631,delve into,0,0.0,0.0,26.231
+HC3,HC3 open_qa ChatGPT,all,1187,,140631,inflected delve family,0,0.0,0.0,26.231
+HC3,HC3 open_qa ChatGPT,all,1187,,140631,inflected delve family + into,0,0.0,0.0,26.231
+HC3,HC3 wiki_csai human,all,842,,164845,delve,0,0.0,0.0,22.378
+HC3,HC3 wiki_csai human,all,842,,164845,delve into,0,0.0,0.0,22.378
+HC3,HC3 wiki_csai human,all,842,,164845,inflected delve family,0,0.0,0.0,22.378
+HC3,HC3 wiki_csai human,all,842,,164845,inflected delve family + into,0,0.0,0.0,22.378
+HC3,HC3 wiki_csai ChatGPT,all,842,,156875,delve,0,0.0,0.0,23.515
+HC3,HC3 wiki_csai ChatGPT,all,842,,156875,delve into,0,0.0,0.0,23.515
+HC3,HC3 wiki_csai ChatGPT,all,842,,156875,inflected delve family,0,0.0,0.0,23.515
+HC3,HC3 wiki_csai ChatGPT,all,842,,156875,inflected delve family + into,0,0.0,0.0,23.515
+HC3,HC3 finance human,all,3933,,687163,delve,0,0.0,0.0,5.368
+HC3,HC3 finance human,all,3933,,687163,delve into,0,0.0,0.0,5.368
+HC3,HC3 finance human,all,3933,,687163,inflected delve family,1,1.455,0.037,8.108
+HC3,HC3 finance human,all,3933,,687163,inflected delve family + into,1,1.455,0.037,8.108
+HC3,HC3 finance ChatGPT,all,3933,,823657,delve,1,1.214,0.031,6.765
+HC3,HC3 finance ChatGPT,all,3933,,823657,delve into,0,0.0,0.0,4.479
+HC3,HC3 finance ChatGPT,all,3933,,823657,inflected delve family,1,1.214,0.031,6.765
+HC3,HC3 finance ChatGPT,all,3933,,823657,inflected delve family + into,0,0.0,0.0,4.479
+HC3,HC3 medicine human,all,1246,,105809,delve,0,0.0,0.0,34.864
+HC3,HC3 medicine human,all,1246,,105809,delve into,0,0.0,0.0,34.864
+HC3,HC3 medicine human,all,1246,,105809,inflected delve family,0,0.0,0.0,34.864
+HC3,HC3 medicine human,all,1246,,105809,inflected delve family + into,0,0.0,0.0,34.864
+HC3,HC3 medicine ChatGPT,all,1246,,234538,delve,0,0.0,0.0,15.728
+HC3,HC3 medicine ChatGPT,all,1246,,234538,delve into,0,0.0,0.0,15.728
+HC3,HC3 medicine ChatGPT,all,1246,,234538,inflected delve family,0,0.0,0.0,15.728
+HC3,HC3 medicine ChatGPT,all,1246,,234538,inflected delve family + into,0,0.0,0.0,15.728
+NOW,GB,2010-2019,18431,,11083642,delve,31,2.7969145881831983,1.9003677653195452,3.969997001278889
+NOW,GB,2010-2019,18431,,11083642,delve into,20,1.8044610246343216,1.102211672427163,2.7868437019776167
+NOW,GB,2010-2019,18431,,11083642,inflected delve family,68,6.135167483756693,4.764197612357243,7.777786683838178
+NOW,GB,2010-2019,18431,,11083642,inflected delve family + into,52,4.691598664049236,3.5039102851266066,6.152407461452913
+NOW,NG,2010-2019,10979,,5251544,delve,5,0.952100944027128,0.3091445849293885,2.2218859975890273
+NOW,NG,2010-2019,10979,,5251544,delve into,5,0.952100944027128,0.3091445849293885,2.2218859975890273
+NOW,NG,2010-2019,10979,,5251544,inflected delve family,17,3.2371432096922352,1.8857552121066288,5.182979865713134
+NOW,NG,2010-2019,10979,,5251544,inflected delve family + into,13,2.475462454470533,1.31807950023913,4.233116187955176
+NOW,US,2010-2019,24853,,16051056,delve,39,2.429746678349387,1.727787410961402,3.3215436956816324
+NOW,US,2010-2019,24853,,16051056,delve into,29,1.806734709541852,1.2099985905941602,2.5947724211158816
+NOW,US,2010-2019,24853,,16051056,inflected delve family,88,5.48250532550631,4.39712958892529,6.754599899374489
+NOW,US,2010-2019,24853,,16051056,inflected delve family + into,71,4.4233849785335,3.4547003670349805,5.579498265229442
